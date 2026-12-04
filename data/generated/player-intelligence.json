@@ -4,7 +4,7 @@
     "sourceUrl": "https://github.com/dcaribou/transfermarkt-datasets",
     "license": "CC0-1.0",
     "datasetUpdatedAt": "2026-08-05",
-    "generatedAt": "2026-11-26T16:05:27.287Z",
+    "generatedAt": "2026-12-04T06:40:01.778Z",
     "performanceSeason": "2025/26",
     "methodVersion": "strict-market-link-v2",
     "matchedPlayers": 268,
@@ -45,6 +45,19 @@
         "valuedAt": "2024-06-24",
         "source": "Transfermarkt open dataset",
         "sourceUrl": "https://www.transfermarkt.co.uk/salim-el-jebari/profil/spieler/935457"
+      },
+      "previousSeason": null
+    },
+    {
+      "playerId": "fd-player-1005814",
+      "sourcePlayerId": "1371326",
+      "sourcePlayerName": "Diego Díaz",
+      "matchMethod": "EXACT",
+      "marketValue": {
+        "amountEur": 150000,
+        "valuedAt": "2026-05-22",
+        "source": "Transfermarkt open dataset",
+        "sourceUrl": "https://www.transfermarkt.co.uk/diego-diaz/profil/spieler/1371326"
       },
       "previousSeason": null
     },
@@ -2071,19 +2084,6 @@
         "valuedAt": "2023-10-19",
         "source": "Transfermarkt open dataset",
         "sourceUrl": "https://www.transfermarkt.co.uk/sergio-lopez/profil/spieler/523972"
-      },
-      "previousSeason": null
-    },
-    {
-      "playerId": "fd-player-427599",
-      "sourcePlayerId": "537763",
-      "sourcePlayerName": "Jordi Martín",
-      "matchMethod": "EXACT",
-      "marketValue": {
-        "amountEur": 600000,
-        "valuedAt": "2024-06-07",
-        "source": "Transfermarkt open dataset",
-        "sourceUrl": "https://www.transfermarkt.co.uk/jordi-martin/profil/spieler/537763"
       },
       "previousSeason": null
     },
