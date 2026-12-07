@@ -4,13 +4,13 @@
     "sourceUrl": "https://github.com/dcaribou/transfermarkt-datasets",
     "license": "CC0-1.0",
     "datasetUpdatedAt": "2026-08-05",
-    "generatedAt": "2026-12-04T06:40:01.778Z",
+    "generatedAt": "2026-12-07T17:55:39.292Z",
     "performanceSeason": "2025/26",
     "methodVersion": "strict-market-link-v2",
-    "matchedPlayers": 268,
+    "matchedPlayers": 269,
     "playersWithPerformance": 0,
-    "playersWithMarketValue": 227,
-    "catalogPlayers": 689,
+    "playersWithMarketValue": 228,
+    "catalogPlayers": 690,
     "note": "El valor es una estimación publicada por la fuente, no un precio de Fantasy. Se conserva la fecha real de la última valoración y se aceptan solo nombres exactos o coincidencias asistidas por club, posición y edad."
   },
   "players": [
@@ -2508,6 +2508,19 @@
         "valuedAt": "2023-06-14",
         "source": "Transfermarkt open dataset",
         "sourceUrl": "https://www.transfermarkt.co.uk/fran-gamez/profil/spieler/442816"
+      },
+      "previousSeason": null
+    },
+    {
+      "playerId": "fd-player-824994",
+      "sourcePlayerId": "720532",
+      "sourcePlayerName": "Diego Bri",
+      "matchMethod": "EXACT",
+      "marketValue": {
+        "amountEur": 200000,
+        "valuedAt": "2023-10-13",
+        "source": "Transfermarkt open dataset",
+        "sourceUrl": "https://www.transfermarkt.co.uk/diego-bri/profil/spieler/720532"
       },
       "previousSeason": null
     },
