@@ -1,9 +1,9 @@
 {
   "metadata": {
     "provider": "RFEF / widget público de competición",
-    "importedAt": "2026-12-07T17:55:36.634Z",
+    "importedAt": "2026-12-10T21:42:53.893Z",
     "season": "2025/26",
-    "matchedPlayers": 537,
+    "matchedPlayers": 536,
     "catalogPlayers": 690,
     "note": "Las titularidades se derivan como PJ menos apariciones como suplente (columna S de la ficha pública). Solo se usa el identificador estable de cada jugador del catálogo actual."
   },
@@ -5687,22 +5687,6 @@
       "yellowCards": 6,
       "redCards": 1,
       "minutes": 3378
-    },
-    {
-      "playerId": "fd-player-599182",
-      "sourcePlayerId": "599182",
-      "teamId": "fd-team-2115",
-      "season": "2025/26",
-      "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=599182&team=2115&season=2026&style=rfef&lang=es",
-      "competition": "Liga Polaca",
-      "appearances": 5,
-      "substituteAppearances": 1,
-      "starts": 4,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
-      "redCards": 0,
-      "minutes": 284
     },
     {
       "playerId": "fd-player-599206",

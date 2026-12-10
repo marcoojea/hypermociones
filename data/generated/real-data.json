@@ -7,7 +7,7 @@
     "season": "2026/27",
     "startsOn": "2026-08-16",
     "endsOn": "2027-05-30",
-    "importedAt": "2026-12-07T17:47:58.483Z",
+    "importedAt": "2026-12-10T21:35:11.012Z",
     "includesPlayerAggregates": true,
     "unavailableMetrics": [
       "xG",
@@ -2176,7 +2176,7 @@
       "name": "Dani Sánchez",
       "shirtNumber": null,
       "nationality": "ES",
-      "age": 20,
+      "age": 21,
       "heightCm": 174,
       "weightKg": 68,
       "position": "DEF",
@@ -3769,6 +3769,53 @@
       ]
     },
     {
+      "id": "fd-player-3570728",
+      "slug": "t-olmedo-3570728",
+      "name": "T. Olmedo",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 18,
+      "heightCm": 178,
+      "weightKg": 66,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-9501",
+        "name": "FC Andorra",
+        "shortName": "AND",
+        "slug": "fc-andorra-9501",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": null,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "vs CEU",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
       "id": "fd-player-3266190",
       "slug": "efe-akman-3266190",
       "name": "Efe Akman",
@@ -3939,7 +3986,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 7,
+      "yellowCards": 8,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -4098,53 +4145,6 @@
       ]
     },
     {
-      "id": "fd-player-3570728",
-      "slug": "t-olmedo-3570728",
-      "name": "T. Olmedo",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 18,
-      "heightCm": 178,
-      "weightKg": 66,
-      "position": "MED",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-9501",
-        "name": "FC Andorra",
-        "shortName": "AND",
-        "slug": "fc-andorra-9501",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": null,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "vs CEU",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-999794",
       "slug": "alex-calvo-999794",
       "name": "Álex Calvo",
@@ -4221,7 +4221,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": null,
+      "yellowCards": 1,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -4307,7 +4307,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": 3,
+      "goals": 4,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -6453,7 +6453,7 @@
       "name": "K. Toibibou",
       "shirtNumber": null,
       "nationality": "KM",
-      "age": 21,
+      "age": 22,
       "heightCm": 186,
       "weightKg": 72,
       "position": "DEF",
@@ -7934,7 +7934,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "redCards": 1,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -8208,7 +8208,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": 1,
+      "goals": 2,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -8396,7 +8396,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": 5,
+      "goals": 6,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -8780,7 +8780,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 3,
+      "yellowCards": 4,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -12229,53 +12229,6 @@
       ]
     },
     {
-      "id": "fd-player-847726",
-      "slug": "tasende-847726",
-      "name": "Tasende",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 26,
-      "heightCm": 172,
-      "weightKg": 64,
-      "position": "DEF",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-831",
-        "name": "Córdoba CF",
-        "shortName": "COR",
-        "slug": "cordoba-cf-831",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": 5,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "@ BUR",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-3189508",
       "slug": "dani-budesca-3189508",
       "name": "Dani Budesca",
@@ -12306,6 +12259,53 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 4,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "@ BUR",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
+      "id": "fd-player-847726",
+      "slug": "tasende-847726",
+      "name": "Tasende",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 26,
+      "heightCm": 172,
+      "weightKg": 64,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-831",
+        "name": "Córdoba CF",
+        "shortName": "COR",
+        "slug": "cordoba-cf-831",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": 5,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -12652,6 +12652,53 @@
       ]
     },
     {
+      "id": "fd-player-988701",
+      "slug": "a-ghailan-988701",
+      "name": "A. Ghailan",
+      "shirtNumber": null,
+      "nationality": "MA",
+      "age": 26,
+      "heightCm": 187,
+      "weightKg": 80,
+      "position": "MED",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-831",
+        "name": "Córdoba CF",
+        "shortName": "COR",
+        "slug": "cordoba-cf-831",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": 2,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "@ BUR",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
       "id": "fd-player-3328603",
       "slug": "b-garcia-3328603",
       "name": "B. García",
@@ -12981,53 +13028,6 @@
       ]
     },
     {
-      "id": "fd-player-988701",
-      "slug": "a-ghailan-988701",
-      "name": "A. Ghailan",
-      "shirtNumber": null,
-      "nationality": "MA",
-      "age": 26,
-      "heightCm": 187,
-      "weightKg": 80,
-      "position": "DEL",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-831",
-        "name": "Córdoba CF",
-        "shortName": "COR",
-        "slug": "cordoba-cf-831",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": 2,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": 2,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "@ BUR",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-170275",
       "slug": "c-carracedo-170275",
       "name": "C. Carracedo",
@@ -13049,7 +13049,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -13096,7 +13096,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": 6,
+      "goals": 8,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -13284,7 +13284,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -13997,7 +13997,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -16582,7 +16582,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "redCards": 1,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -18339,6 +18339,53 @@
       ]
     },
     {
+      "id": "fd-player-3328605",
+      "slug": "puma-3328605",
+      "name": "Puma",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 19,
+      "heightCm": 178,
+      "weightKg": 72,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-4235",
+        "name": "Granada CF",
+        "shortName": "GRA",
+        "slug": "granada-cf-4235",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": null,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "@ OVI",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
       "id": "fd-player-998216",
       "slug": "pau-casadesus-998216",
       "name": "Pau Casadesús",
@@ -18603,7 +18650,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -19496,7 +19543,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 5,
+      "yellowCards": 6,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -19731,7 +19778,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 4,
+      "yellowCards": 5,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -19803,7 +19850,7 @@
       "nationality": "ES",
       "age": 19,
       "heightCm": 179,
-      "weightKg": null,
+      "weightKg": 74,
       "position": "MED",
       "status": "UNKNOWN",
       "team": {
@@ -20154,7 +20201,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -20710,7 +20757,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -22552,7 +22599,7 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 3,
-      "redCards": null,
+      "redCards": 1,
       "fantasyPoints": null,
       "pointsPerGame": null,
       "form": null,
@@ -23115,7 +23162,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 3,
+      "yellowCards": 4,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -23209,7 +23256,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": null,
+      "yellowCards": 1,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -23538,7 +23585,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -24454,7 +24501,7 @@
       "name": "Samu Rodríguez",
       "shirtNumber": null,
       "nationality": "ES",
-      "age": 21,
+      "age": 22,
       "heightCm": 182,
       "weightKg": 74,
       "position": "DEF",
@@ -24855,53 +24902,6 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 3,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "vs GRA",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
-      "id": "fd-player-599182",
-      "slug": "b-domingues-599182",
-      "name": "B. Dominguès",
-      "shirtNumber": null,
-      "nationality": "FR",
-      "age": 26,
-      "heightCm": 172,
-      "weightKg": 63,
-      "position": "DEL",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-2115",
-        "name": "Real Oviedo",
-        "shortName": "OVI",
-        "slug": "real-oviedo-2115",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": null,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -25577,53 +25577,6 @@
       ]
     },
     {
-      "id": "fd-player-3401755",
-      "slug": "iker-calderon-3401755",
-      "name": "Iker Calderón",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 20,
-      "heightCm": 194,
-      "weightKg": 78,
-      "position": "DEF",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-2121",
-        "name": "Real Sociedad de Fútbol B",
-        "shortName": "RSB",
-        "slug": "real-sociedad-de-futbol-b-2121",
-        "primaryColor": "#cfe8e2",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": 1,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "vs CAS",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-3227675",
       "slug": "iker-ropero-3227675",
       "name": "Iker Ropero",
@@ -25654,6 +25607,53 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": null,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "vs CAS",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
+      "id": "fd-player-3401755",
+      "slug": "iker-calderon-3401755",
+      "name": "Iker Calderón",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 20,
+      "heightCm": 194,
+      "weightKg": 78,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-2121",
+        "name": "Real Sociedad de Fútbol B",
+        "shortName": "RSB",
+        "slug": "real-sociedad-de-futbol-b-2121",
+        "primaryColor": "#cfe8e2",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": 1,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -25911,56 +25911,9 @@
       "name": "P. Larrañaga",
       "shirtNumber": null,
       "nationality": "ES",
-      "age": 17,
+      "age": 18,
       "heightCm": null,
       "weightKg": null,
-      "position": "DEF",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-2121",
-        "name": "Real Sociedad de Fútbol B",
-        "shortName": "RSB",
-        "slug": "real-sociedad-de-futbol-b-2121",
-        "primaryColor": "#cfe8e2",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": null,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "vs CAS",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
-      "id": "fd-player-3315390",
-      "slug": "unax-ayo-3315390",
-      "name": "Unax Ayo",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 20,
-      "heightCm": 185,
-      "weightKg": 70,
       "position": "DEF",
       "status": "UNKNOWN",
       "team": {
@@ -26030,6 +25983,53 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 3,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "vs CAS",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
+      "id": "fd-player-3315390",
+      "slug": "unax-ayo-3315390",
+      "name": "Unax Ayo",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 20,
+      "heightCm": 185,
+      "weightKg": 70,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-2121",
+        "name": "Real Sociedad de Fútbol B",
+        "shortName": "RSB",
+        "slug": "real-sociedad-de-futbol-b-2121",
+        "primaryColor": "#cfe8e2",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": null,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -28726,53 +28726,6 @@
       ]
     },
     {
-      "id": "fd-player-868917",
-      "slug": "pablo-garcia-868917",
-      "name": "Pablo García",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 26,
-      "heightCm": 178,
-      "weightKg": 68,
-      "position": "DEF",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-2125",
-        "name": "Real Sporting de Gijón",
-        "shortName": "SPO",
-        "slug": "real-sporting-de-gijon-2125",
-        "primaryColor": "#f3d55b",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": 1,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": 1,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "vs SAB",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-214031",
       "slug": "pablo-vazquez-214031",
       "name": "Pablo Vázquez",
@@ -28803,6 +28756,53 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 3,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "vs SAB",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
+      "id": "fd-player-868917",
+      "slug": "pablo-garcia-868917",
+      "name": "Pablo García",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 26,
+      "heightCm": 178,
+      "weightKg": 68,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-2125",
+        "name": "Real Sporting de Gijón",
+        "shortName": "SPO",
+        "slug": "real-sporting-de-gijon-2125",
+        "primaryColor": "#f3d55b",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": 1,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -29930,7 +29930,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 4,
+      "yellowCards": 5,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -29977,7 +29977,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 3,
+      "yellowCards": 4,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -30204,7 +30204,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -30298,7 +30298,7 @@
       "appearances": null,
       "starts": null,
       "minutes": null,
-      "goals": 1,
+      "goals": 2,
       "assists": null,
       "xg": null,
       "xa": null,
@@ -30353,7 +30353,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": 3,
+      "yellowCards": 4,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -30588,7 +30588,7 @@
       "shots": null,
       "keyPasses": null,
       "cleanSheets": null,
-      "yellowCards": null,
+      "yellowCards": 1,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -31452,53 +31452,6 @@
       ]
     },
     {
-      "id": "fd-player-159799",
-      "slug": "ivan-alejo-159799",
-      "name": "Iván Alejo",
-      "shirtNumber": null,
-      "nationality": "ES",
-      "age": 31,
-      "heightCm": 186,
-      "weightKg": 77,
-      "position": "DEF",
-      "status": "UNKNOWN",
-      "team": {
-        "id": "fd-team-2654",
-        "name": "Real Valladolid CF",
-        "shortName": "VLL",
-        "slug": "real-valladolid-cf-2654",
-        "primaryColor": "#efc6c2",
-        "crestUrl": null
-      },
-      "appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
-      "xg": null,
-      "xa": null,
-      "xgi": null,
-      "shots": null,
-      "keyPasses": null,
-      "cleanSheets": null,
-      "yellowCards": 8,
-      "redCards": null,
-      "fantasyPoints": null,
-      "pointsPerGame": null,
-      "form": null,
-      "fis": null,
-      "nextOpponent": "@ MLL",
-      "fixtureDifficulty": null,
-      "recentMinutes": [],
-      "recentPoints": [],
-      "strengths": [
-        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
-      ],
-      "risks": [
-        "Disponibilidad competitiva pendiente de la información oficial"
-      ]
-    },
-    {
       "id": "fd-player-998224",
       "slug": "ivan-garriel-998224",
       "name": "Iván Garriel",
@@ -31529,6 +31482,53 @@
       "keyPasses": null,
       "cleanSheets": null,
       "yellowCards": 3,
+      "redCards": null,
+      "fantasyPoints": null,
+      "pointsPerGame": null,
+      "form": null,
+      "fis": null,
+      "nextOpponent": "@ MLL",
+      "fixtureDifficulty": null,
+      "recentMinutes": [],
+      "recentPoints": [],
+      "strengths": [
+        "Plantilla 2026/27 obtenida de RFEF (plantillas oficiales)"
+      ],
+      "risks": [
+        "Disponibilidad competitiva pendiente de la información oficial"
+      ]
+    },
+    {
+      "id": "fd-player-159799",
+      "slug": "ivan-alejo-159799",
+      "name": "Iván Alejo",
+      "shirtNumber": null,
+      "nationality": "ES",
+      "age": 31,
+      "heightCm": 186,
+      "weightKg": 77,
+      "position": "DEF",
+      "status": "UNKNOWN",
+      "team": {
+        "id": "fd-team-2654",
+        "name": "Real Valladolid CF",
+        "shortName": "VLL",
+        "slug": "real-valladolid-cf-2654",
+        "primaryColor": "#efc6c2",
+        "crestUrl": null
+      },
+      "appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "xg": null,
+      "xa": null,
+      "xgi": null,
+      "shots": null,
+      "keyPasses": null,
+      "cleanSheets": null,
+      "yellowCards": 8,
       "redCards": null,
       "fantasyPoints": null,
       "pointsPerGame": null,
@@ -36133,7 +36133,7 @@
       "externalId": "thesportsdb-2505843",
       "round": 13,
       "kickoffAt": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeTeam": {
         "id": "fd-team-4235",
         "name": "Granada CF",
@@ -36150,15 +36150,15 @@
         "primaryColor": "#d7e7f5",
         "crestUrl": null
       },
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 2
     },
     {
       "id": "ts-fixture-2505846",
       "externalId": "thesportsdb-2505846",
       "round": 13,
       "kickoffAt": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeTeam": {
         "id": "fd-team-673",
         "name": "CD Castellón",
@@ -36175,15 +36175,15 @@
         "primaryColor": "#efc6c2",
         "crestUrl": null
       },
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "ts-fixture-2505847",
       "externalId": "thesportsdb-2505847",
       "round": 13,
       "kickoffAt": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeTeam": {
         "id": "fd-team-9501",
         "name": "FC Andorra",
@@ -36200,8 +36200,8 @@
         "primaryColor": "#efc6c2",
         "crestUrl": null
       },
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 0
     },
     {
       "id": "ts-fixture-2505850",
@@ -37258,7 +37258,7 @@
       "externalId": "thesportsdb-2505884",
       "round": 17,
       "kickoffAt": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "homeTeam": {
         "id": "fd-team-831",
         "name": "Córdoba CF",
@@ -37275,8 +37275,8 @@
         "primaryColor": "#f3d55b",
         "crestUrl": null
       },
-      "homeScore": 0,
-      "awayScore": 0
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "id": "ts-fixture-2505890",
@@ -37304,10 +37304,35 @@
       "awayScore": 3
     },
     {
+      "id": "ts-fixture-2505901",
+      "externalId": "thesportsdb-2505901",
+      "round": 18,
+      "kickoffAt": "2026-12-11T19:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-183",
+        "name": "UD Almería",
+        "shortName": "ALM",
+        "slug": "ud-almeria-183",
+        "primaryColor": "#f3d55b",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-140",
+        "name": "Albacete Balompié",
+        "shortName": "ALB",
+        "slug": "albacete-balompie-140",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
       "id": "ts-fixture-2505894",
       "externalId": "thesportsdb-2505894",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-12T20:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-2563",
@@ -37332,7 +37357,7 @@
       "id": "ts-fixture-2505895",
       "externalId": "thesportsdb-2505895",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-12T13:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-1535",
@@ -37354,10 +37379,60 @@
       "awayScore": null
     },
     {
+      "id": "ts-fixture-2505899",
+      "externalId": "thesportsdb-2505899",
+      "round": 18,
+      "kickoffAt": "2026-12-12T17:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-2115",
+        "name": "Real Oviedo",
+        "shortName": "OVI",
+        "slug": "real-oviedo-2115",
+        "primaryColor": "#d8cbe8",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-2121",
+        "name": "Real Sociedad de Fútbol B",
+        "shortName": "RSB",
+        "slug": "real-sociedad-de-futbol-b-2121",
+        "primaryColor": "#cfe8e2",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505902",
+      "externalId": "thesportsdb-2505902",
+      "round": 18,
+      "kickoffAt": "2026-12-12T15:15:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-603",
+        "name": "Cádiz CF",
+        "shortName": "CAD",
+        "slug": "cadiz-cf-603",
+        "primaryColor": "#d8cbe8",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-2198",
+        "name": "CE Sabadell FC",
+        "shortName": "SAB",
+        "slug": "ce-sabadell-fc-2198",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
       "id": "ts-fixture-2505896",
       "externalId": "thesportsdb-2505896",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-13T13:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-957",
@@ -37382,7 +37457,7 @@
       "id": "ts-fixture-2505897",
       "externalId": "thesportsdb-2505897",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-13T17:30:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-831",
@@ -37407,7 +37482,7 @@
       "id": "ts-fixture-2505898",
       "externalId": "thesportsdb-2505898",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-13T15:15:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-4235",
@@ -37429,35 +37504,10 @@
       "awayScore": null
     },
     {
-      "id": "ts-fixture-2505899",
-      "externalId": "thesportsdb-2505899",
-      "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-2115",
-        "name": "Real Oviedo",
-        "shortName": "OVI",
-        "slug": "real-oviedo-2115",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-2121",
-        "name": "Real Sociedad de Fútbol B",
-        "shortName": "RSB",
-        "slug": "real-sociedad-de-futbol-b-2121",
-        "primaryColor": "#cfe8e2",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "ts-fixture-2505900",
       "externalId": "thesportsdb-2505900",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-13T20:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-2654",
@@ -37479,60 +37529,10 @@
       "awayScore": null
     },
     {
-      "id": "ts-fixture-2505901",
-      "externalId": "thesportsdb-2505901",
-      "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-183",
-        "name": "UD Almería",
-        "shortName": "ALM",
-        "slug": "ud-almeria-183",
-        "primaryColor": "#f3d55b",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-140",
-        "name": "Albacete Balompié",
-        "shortName": "ALB",
-        "slug": "albacete-balompie-140",
-        "primaryColor": "#d9e6d5",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "ts-fixture-2505902",
-      "externalId": "thesportsdb-2505902",
-      "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-603",
-        "name": "Cádiz CF",
-        "shortName": "CAD",
-        "slug": "cadiz-cf-603",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-2198",
-        "name": "CE Sabadell FC",
-        "shortName": "SAB",
-        "slug": "ce-sabadell-fc-2198",
-        "primaryColor": "#d9e6d5",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "ts-fixture-2505903",
       "externalId": "thesportsdb-2505903",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-13T17:30:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-1623",
@@ -37557,7 +37557,7 @@
       "id": "ts-fixture-2505904",
       "externalId": "thesportsdb-2505904",
       "round": 18,
-      "kickoffAt": "2026-12-13T16:00:00Z",
+      "kickoffAt": "2026-12-14T19:30:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-977",
@@ -37579,60 +37579,10 @@
       "awayScore": null
     },
     {
-      "id": "ts-fixture-2505905",
-      "externalId": "thesportsdb-2505905",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-2477",
-        "name": "CD Tenerife",
-        "shortName": "TEN",
-        "slug": "cd-tenerife-2477",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-2115",
-        "name": "Real Oviedo",
-        "shortName": "OVI",
-        "slug": "real-oviedo-2115",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "ts-fixture-2505906",
-      "externalId": "thesportsdb-2505906",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-140",
-        "name": "Albacete Balompié",
-        "shortName": "ALB",
-        "slug": "albacete-balompie-140",
-        "primaryColor": "#d9e6d5",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-1623",
-        "name": "RCD Mallorca",
-        "shortName": "MLL",
-        "slug": "rcd-mallorca-1623",
-        "primaryColor": "#efc6c2",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "ts-fixture-2505907",
       "externalId": "thesportsdb-2505907",
       "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
+      "kickoffAt": "2026-12-19T20:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-183",
@@ -37654,110 +37604,10 @@
       "awayScore": null
     },
     {
-      "id": "ts-fixture-2505908",
-      "externalId": "thesportsdb-2505908",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-2125",
-        "name": "Real Sporting de Gijón",
-        "shortName": "SPO",
-        "slug": "real-sporting-de-gijon-2125",
-        "primaryColor": "#f3d55b",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-1535",
-        "name": "CD Leganés",
-        "shortName": "LEG",
-        "slug": "cd-leganes-1535",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "ts-fixture-2505909",
-      "externalId": "thesportsdb-2505909",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-673",
-        "name": "CD Castellón",
-        "shortName": "CAS",
-        "slug": "cd-castellon-673",
-        "primaryColor": "#cfe8e2",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-4235",
-        "name": "Granada CF",
-        "shortName": "GRA",
-        "slug": "granada-cf-4235",
-        "primaryColor": "#d9e6d5",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "ts-fixture-2505910",
-      "externalId": "thesportsdb-2505910",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-9501",
-        "name": "FC Andorra",
-        "shortName": "AND",
-        "slug": "fc-andorra-9501",
-        "primaryColor": "#d7e7f5",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-603",
-        "name": "Cádiz CF",
-        "shortName": "CAD",
-        "slug": "cadiz-cf-603",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "ts-fixture-2505911",
-      "externalId": "thesportsdb-2505911",
-      "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
-      "status": "SCHEDULED",
-      "homeTeam": {
-        "id": "fd-team-713",
-        "name": "RC Celta Fortuna",
-        "shortName": "CEL",
-        "slug": "rc-celta-fortuna-713",
-        "primaryColor": "#d9e6d5",
-        "crestUrl": null
-      },
-      "awayTeam": {
-        "id": "fd-team-977",
-        "name": "CD Eldense",
-        "shortName": "ELD",
-        "slug": "cd-eldense-977",
-        "primaryColor": "#d8cbe8",
-        "crestUrl": null
-      },
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "ts-fixture-2505912",
       "externalId": "thesportsdb-2505912",
       "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
+      "kickoffAt": "2026-12-19T17:30:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-565",
@@ -37782,7 +37632,7 @@
       "id": "ts-fixture-2505913",
       "externalId": "thesportsdb-2505913",
       "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
+      "kickoffAt": "2026-12-19T17:30:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-2121",
@@ -37807,7 +37657,7 @@
       "id": "ts-fixture-2505914",
       "externalId": "thesportsdb-2505914",
       "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
+      "kickoffAt": "2026-12-19T13:00:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-2198",
@@ -37832,7 +37682,7 @@
       "id": "ts-fixture-2505915",
       "externalId": "thesportsdb-2505915",
       "round": 19,
-      "kickoffAt": "2026-12-20T16:00:00Z",
+      "kickoffAt": "2026-12-19T15:15:00Z",
       "status": "SCHEDULED",
       "homeTeam": {
         "id": "fd-team-665",
@@ -37848,6 +37698,156 @@
         "shortName": "EIB",
         "slug": "sd-eibar-957",
         "primaryColor": "#efc6c2",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505905",
+      "externalId": "thesportsdb-2505905",
+      "round": 19,
+      "kickoffAt": "2026-12-20T15:15:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-2477",
+        "name": "CD Tenerife",
+        "shortName": "TEN",
+        "slug": "cd-tenerife-2477",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-2115",
+        "name": "Real Oviedo",
+        "shortName": "OVI",
+        "slug": "real-oviedo-2115",
+        "primaryColor": "#d8cbe8",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505906",
+      "externalId": "thesportsdb-2505906",
+      "round": 19,
+      "kickoffAt": "2026-12-20T13:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-140",
+        "name": "Albacete Balompié",
+        "shortName": "ALB",
+        "slug": "albacete-balompie-140",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-1623",
+        "name": "RCD Mallorca",
+        "shortName": "MLL",
+        "slug": "rcd-mallorca-1623",
+        "primaryColor": "#efc6c2",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505908",
+      "externalId": "thesportsdb-2505908",
+      "round": 19,
+      "kickoffAt": "2026-12-20T17:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-2125",
+        "name": "Real Sporting de Gijón",
+        "shortName": "SPO",
+        "slug": "real-sporting-de-gijon-2125",
+        "primaryColor": "#f3d55b",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-1535",
+        "name": "CD Leganés",
+        "shortName": "LEG",
+        "slug": "cd-leganes-1535",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505909",
+      "externalId": "thesportsdb-2505909",
+      "round": 19,
+      "kickoffAt": "2026-12-20T20:00:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-673",
+        "name": "CD Castellón",
+        "shortName": "CAS",
+        "slug": "cd-castellon-673",
+        "primaryColor": "#cfe8e2",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-4235",
+        "name": "Granada CF",
+        "shortName": "GRA",
+        "slug": "granada-cf-4235",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505910",
+      "externalId": "thesportsdb-2505910",
+      "round": 19,
+      "kickoffAt": "2026-12-20T17:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-9501",
+        "name": "FC Andorra",
+        "shortName": "AND",
+        "slug": "fc-andorra-9501",
+        "primaryColor": "#d7e7f5",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-603",
+        "name": "Cádiz CF",
+        "shortName": "CAD",
+        "slug": "cadiz-cf-603",
+        "primaryColor": "#d8cbe8",
+        "crestUrl": null
+      },
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "ts-fixture-2505911",
+      "externalId": "thesportsdb-2505911",
+      "round": 19,
+      "kickoffAt": "2026-12-21T19:30:00Z",
+      "status": "SCHEDULED",
+      "homeTeam": {
+        "id": "fd-team-713",
+        "name": "RC Celta Fortuna",
+        "shortName": "CEL",
+        "slug": "rc-celta-fortuna-713",
+        "primaryColor": "#d9e6d5",
+        "crestUrl": null
+      },
+      "awayTeam": {
+        "id": "fd-team-977",
+        "name": "CD Eldense",
+        "shortName": "ELD",
+        "slug": "cd-eldense-977",
+        "primaryColor": "#d8cbe8",
         "crestUrl": null
       },
       "homeScore": null,
@@ -44183,7 +44183,7 @@
     "provider": "TheSportsDB",
     "leagueId": "4400",
     "season": "2026-2027",
-    "fetchedAt": "2026-12-07T17:52:20.294Z",
+    "fetchedAt": "2026-12-10T21:39:31.726Z",
     "rounds": 42,
     "matches": 462,
     "attribution": "Calendario y resultados de TheSportsDB"
