@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-10T10:05:15.767Z",
+    "fetchedAt": "2026-12-11T03:18:07.320Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
     "errors": []
@@ -196477,8 +196477,53 @@
       ]
     },
     {
+      "espnId": "401883094",
+      "date": "2026-12-11",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Almería",
+        "score": 0
+      },
+      "away": {
+        "name": "Albacete",
+        "score": 0
+      },
+      "round": 18,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
       "espnId": "401882288",
-      "date": "2026-12-13",
+      "date": "2026-12-12",
       "state": "pre",
       "completed": false,
       "home": {
@@ -196522,16 +196567,106 @@
       "players": []
     },
     {
-      "espnId": "401882289",
-      "date": "2026-12-13",
+      "espnId": "401883089",
+      "date": "2026-12-12",
       "state": "pre",
       "completed": false,
       "home": {
-        "name": "Eldense",
+        "name": "Leganés",
         "score": 0
       },
       "away": {
-        "name": "FC Andorra",
+        "name": "Ceuta",
+        "score": 0
+      },
+      "round": 18,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883093",
+      "date": "2026-12-12",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Cádiz",
+        "score": 0
+      },
+      "away": {
+        "name": "CD Sabadell",
+        "score": 0
+      },
+      "round": 18,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883301",
+      "date": "2026-12-12",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Las Palmas",
+        "score": 0
+      },
+      "away": {
+        "name": "RC Celta Fortuna",
         "score": 0
       },
       "round": 18,
@@ -196622,51 +196757,6 @@
       },
       "away": {
         "name": "Burgos",
-        "score": 0
-      },
-      "round": 18,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883089",
-      "date": "2026-12-13",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Leganés",
-        "score": 0
-      },
-      "away": {
-        "name": "Ceuta",
         "score": 0
       },
       "round": 18,
@@ -196837,106 +196927,16 @@
       "players": []
     },
     {
-      "espnId": "401883093",
-      "date": "2026-12-13",
+      "espnId": "401882289",
+      "date": "2026-12-14",
       "state": "pre",
       "completed": false,
       "home": {
-        "name": "Cádiz",
+        "name": "Eldense",
         "score": 0
       },
       "away": {
-        "name": "CD Sabadell",
-        "score": 0
-      },
-      "round": 18,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883094",
-      "date": "2026-12-13",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Almería",
-        "score": 0
-      },
-      "away": {
-        "name": "Albacete",
-        "score": 0
-      },
-      "round": 18,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883301",
-      "date": "2026-12-13",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Las Palmas",
-        "score": 0
-      },
-      "away": {
-        "name": "RC Celta Fortuna",
+        "name": "FC Andorra",
         "score": 0
       },
       "round": 18,
@@ -196973,7 +196973,7 @@
     },
     {
       "espnId": "401882285",
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "state": "pre",
       "completed": false,
       "home": {
@@ -196982,6 +196982,186 @@
       },
       "away": {
         "name": "Córdoba",
+        "score": 0
+      },
+      "round": 19,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883082",
+      "date": "2026-12-19",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "CD Sabadell",
+        "score": 0
+      },
+      "away": {
+        "name": "Las Palmas",
+        "score": 0
+      },
+      "round": 19,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883083",
+      "date": "2026-12-19",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Ceuta",
+        "score": 0
+      },
+      "away": {
+        "name": "Eibar",
+        "score": 0
+      },
+      "round": 19,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883084",
+      "date": "2026-12-19",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Burgos",
+        "score": 0
+      },
+      "away": {
+        "name": "Girona",
+        "score": 0
+      },
+      "round": 19,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883086",
+      "date": "2026-12-19",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Almería",
+        "score": 0
+      },
+      "away": {
+        "name": "Real Valladolid",
         "score": 0
       },
       "round": 19,
@@ -197197,141 +197377,6 @@
       "players": []
     },
     {
-      "espnId": "401883082",
-      "date": "2026-12-20",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "CD Sabadell",
-        "score": 0
-      },
-      "away": {
-        "name": "Las Palmas",
-        "score": 0
-      },
-      "round": 19,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883083",
-      "date": "2026-12-20",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Ceuta",
-        "score": 0
-      },
-      "away": {
-        "name": "Eibar",
-        "score": 0
-      },
-      "round": 19,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883084",
-      "date": "2026-12-20",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Burgos",
-        "score": 0
-      },
-      "away": {
-        "name": "Girona",
-        "score": 0
-      },
-      "round": 19,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
       "espnId": "401883085",
       "date": "2026-12-20",
       "state": "pre",
@@ -197377,53 +197422,8 @@
       "players": []
     },
     {
-      "espnId": "401883086",
-      "date": "2026-12-20",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Almería",
-        "score": 0
-      },
-      "away": {
-        "name": "Real Valladolid",
-        "score": 0
-      },
-      "round": 19,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
       "espnId": "401883300",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "state": "pre",
       "completed": false,
       "home": {
