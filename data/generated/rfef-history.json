@@ -1,9 +1,9 @@
 {
   "metadata": {
     "provider": "RFEF / widget público de competición",
-    "importedAt": "2026-12-14T23:54:50.338Z",
+    "importedAt": "2026-12-17T12:09:34.288Z",
     "season": "2025/26",
-    "matchedPlayers": 539,
+    "matchedPlayers": 540,
     "catalogPlayers": 692,
     "note": "Las titularidades se derivan como PJ menos apariciones como suplente (columna S de la ficha pública). Solo se usa el identificador estable de cada jugador del catálogo actual."
   },
@@ -2830,15 +2830,15 @@
       "teamId": "fd-team-140",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3233777&team=140&season=2026&style=rfef&lang=es",
-      "competition": "Tercera Federación",
-      "appearances": 31,
+      "competition": "Segunda División",
+      "appearances": 1,
       "substituteAppearances": 1,
-      "starts": 30,
-      "goals": 3,
+      "starts": 0,
+      "goals": 0,
       "assists": 0,
-      "yellowCards": 13,
+      "yellowCards": 0,
       "redCards": 0,
-      "minutes": 2731
+      "minutes": 6
     },
     {
       "playerId": "fd-player-3234346",
@@ -3447,6 +3447,22 @@
       "yellowCards": 1,
       "redCards": 0,
       "minutes": 210
+    },
+    {
+      "playerId": "fd-player-3320786",
+      "sourcePlayerId": "3320786",
+      "teamId": "fd-team-1623",
+      "season": "2025/26",
+      "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3320786&team=1623&season=2026&style=rfef&lang=es",
+      "competition": "Tercera Federación",
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "starts": 1,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "minutes": 101
     },
     {
       "playerId": "fd-player-3321742",
