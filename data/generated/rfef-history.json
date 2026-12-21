@@ -1,10 +1,10 @@
 {
   "metadata": {
     "provider": "RFEF / widget público de competición",
-    "importedAt": "2026-12-17T12:09:34.288Z",
+    "importedAt": "2026-12-21T13:51:59.056Z",
     "season": "2025/26",
-    "matchedPlayers": 540,
-    "catalogPlayers": 692,
+    "matchedPlayers": 541,
+    "catalogPlayers": 694,
     "note": "Las titularidades se derivan como PJ menos apariciones como suplente (columna S de la ficha pública). Solo se usa el identificador estable de cada jugador del catálogo actual."
   },
   "players": [
@@ -2286,15 +2286,15 @@
       "teamId": "fd-team-1623",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3184509&team=1623&season=2026&style=rfef&lang=es",
-      "competition": "Segunda División",
-      "appearances": 4,
-      "substituteAppearances": 3,
-      "starts": 1,
+      "competition": "Primera División",
+      "appearances": 2,
+      "substituteAppearances": 2,
+      "starts": 0,
       "goals": 0,
       "assists": 0,
       "yellowCards": 0,
       "redCards": 0,
-      "minutes": 115
+      "minutes": 15
     },
     {
       "playerId": "fd-player-3185036",
@@ -2830,15 +2830,15 @@
       "teamId": "fd-team-140",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3233777&team=140&season=2026&style=rfef&lang=es",
-      "competition": "Segunda División",
-      "appearances": 1,
+      "competition": "Tercera Federación",
+      "appearances": 31,
       "substituteAppearances": 1,
-      "starts": 0,
-      "goals": 0,
+      "starts": 30,
+      "goals": 3,
       "assists": 0,
-      "yellowCards": 0,
+      "yellowCards": 13,
       "redCards": 0,
-      "minutes": 6
+      "minutes": 2731
     },
     {
       "playerId": "fd-player-3234346",
@@ -6743,6 +6743,22 @@
       "yellowCards": 3,
       "redCards": 0,
       "minutes": 739
+    },
+    {
+      "playerId": "fd-player-869169",
+      "sourcePlayerId": "869169",
+      "teamId": "fd-team-673",
+      "season": "2025/26",
+      "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=869169&team=673&season=2026&style=rfef&lang=es",
+      "competition": "MLS - Liga USA",
+      "appearances": 14,
+      "substituteAppearances": 13,
+      "starts": 1,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 0,
+      "redCards": 1,
+      "minutes": 181
     },
     {
       "playerId": "fd-player-869246",

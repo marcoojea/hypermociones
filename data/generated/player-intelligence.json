@@ -4,13 +4,13 @@
     "sourceUrl": "https://github.com/dcaribou/transfermarkt-datasets",
     "license": "CC0-1.0",
     "datasetUpdatedAt": "2026-08-05",
-    "generatedAt": "2026-12-17T12:09:37.641Z",
+    "generatedAt": "2026-12-21T13:52:01.215Z",
     "performanceSeason": "2025/26",
     "methodVersion": "strict-market-link-v2",
-    "matchedPlayers": 269,
+    "matchedPlayers": 268,
     "playersWithPerformance": 0,
-    "playersWithMarketValue": 228,
-    "catalogPlayers": 692,
+    "playersWithMarketValue": 227,
+    "catalogPlayers": 694,
     "note": "El valor es una estimación publicada por la fuente, no un precio de Fantasy. Se conserva la fecha real de la última valoración y se aceptan solo nombres exactos o coincidencias asistidas por club, posición y edad."
   },
   "players": [
@@ -3212,19 +3212,6 @@
         "valuedAt": "2025-12-30",
         "source": "Transfermarkt open dataset",
         "sourceUrl": "https://www.transfermarkt.co.uk/dani-perez/profil/spieler/895331"
-      },
-      "previousSeason": null
-    },
-    {
-      "playerId": "fd-player-999391",
-      "sourcePlayerId": "767229",
-      "sourcePlayerName": "Diego Hormigo",
-      "matchMethod": "EXACT",
-      "marketValue": {
-        "amountEur": 300000,
-        "valuedAt": "2025-12-30",
-        "source": "Transfermarkt open dataset",
-        "sourceUrl": "https://www.transfermarkt.co.uk/diego-hormigo/profil/spieler/767229"
       },
       "previousSeason": null
     },
