@@ -1,7 +1,7 @@
 {
   "metadata": {
     "provider": "RFEF / widget público de competición",
-    "importedAt": "2026-12-21T13:51:59.056Z",
+    "importedAt": "2026-12-24T13:03:35.719Z",
     "season": "2025/26",
     "matchedPlayers": 541,
     "catalogPlayers": 694,
@@ -2318,15 +2318,15 @@
       "teamId": "fd-team-2121",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3188009&team=2121&season=2026&style=rfef&lang=es",
-      "competition": "Primera División",
-      "appearances": 2,
+      "competition": "Segunda División",
+      "appearances": 27,
       "substituteAppearances": 1,
-      "starts": 1,
-      "goals": 0,
-      "assists": 0,
-      "yellowCards": 0,
+      "starts": 26,
+      "goals": 1,
+      "assists": 1,
+      "yellowCards": 3,
       "redCards": 0,
-      "minutes": 94
+      "minutes": 2328
     },
     {
       "playerId": "fd-player-3188012",
@@ -2382,15 +2382,15 @@
       "teamId": "fd-team-2563",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3188383&team=2563&season=2026&style=rfef&lang=es",
-      "competition": "Tercera Federación",
-      "appearances": 25,
-      "substituteAppearances": 2,
-      "starts": 23,
+      "competition": "Segunda Federación",
+      "appearances": 5,
+      "substituteAppearances": 0,
+      "starts": 5,
       "goals": 0,
       "assists": 0,
-      "yellowCards": 5,
+      "yellowCards": 0,
       "redCards": 0,
-      "minutes": 2033
+      "minutes": 450
     },
     {
       "playerId": "fd-player-3189499",
@@ -4670,15 +4670,15 @@
       "teamId": "fd-team-140",
       "season": "2025/26",
       "sourceUrl": "https://widgets.besoccerapps.com/scripts/widgets?type=player_info_ajax&id=3541444&team=140&season=2026&style=rfef&lang=es",
-      "competition": "División de Honor",
-      "appearances": 26,
-      "substituteAppearances": 1,
-      "starts": 25,
-      "goals": 1,
+      "competition": "Segunda División",
+      "appearances": 2,
+      "substituteAppearances": 2,
+      "starts": 0,
+      "goals": 0,
       "assists": 0,
-      "yellowCards": 3,
+      "yellowCards": 0,
       "redCards": 0,
-      "minutes": 2179
+      "minutes": 36
     },
     {
       "playerId": "fd-player-3552175",
