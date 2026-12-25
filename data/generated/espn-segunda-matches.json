@@ -1,9 +1,11 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-25T00:38:44.417Z",
+    "fetchedAt": "2026-12-25T07:06:27.111Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
-    "errors": []
+    "errors": [
+      "calendario 2026-08-14: The operation was aborted due to timeout"
+    ]
   },
   "matches": [
     {
