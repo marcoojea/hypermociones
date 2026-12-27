@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-27T14:20:36.056Z",
+    "fetchedAt": "2026-12-27T19:01:28.039Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
     "errors": []
@@ -220146,6 +220146,276 @@
       "players": []
     },
     {
+      "espnId": "401882282",
+      "date": "2027-01-08",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "CD Sabadell",
+        "score": 0
+      },
+      "away": {
+        "name": "Real Valladolid",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401882283",
+      "date": "2027-01-09",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Mallorca",
+        "score": 0
+      },
+      "away": {
+        "name": "Real Oviedo",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883067",
+      "date": "2027-01-09",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Ceuta",
+        "score": 0
+      },
+      "away": {
+        "name": "Girona",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883069",
+      "date": "2027-01-09",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Almería",
+        "score": 0
+      },
+      "away": {
+        "name": "Las Palmas",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883070",
+      "date": "2027-01-09",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "Albacete",
+        "score": 0
+      },
+      "away": {
+        "name": "FC Andorra",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
+      "espnId": "401883298",
+      "date": "2027-01-09",
+      "state": "pre",
+      "completed": false,
+      "home": {
+        "name": "RC Celta Fortuna",
+        "score": 0
+      },
+      "away": {
+        "name": "Granada",
+        "score": 0
+      },
+      "round": null,
+      "lineups": {
+        "home": null,
+        "away": null
+      },
+      "events": [],
+      "teamStats": {
+        "home": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        },
+        "away": {
+          "possessionPct": null,
+          "totalShots": null,
+          "shotsOnTarget": null,
+          "foulsCommitted": null,
+          "yellowCards": null,
+          "redCards": null,
+          "wonCorners": null,
+          "offsides": null,
+          "saves": null
+        }
+      },
+      "players": []
+    },
+    {
       "espnId": "401882280",
       "date": "2027-01-10",
       "state": "pre",
@@ -220236,141 +220506,6 @@
       "players": []
     },
     {
-      "espnId": "401882282",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "CD Sabadell",
-        "score": 0
-      },
-      "away": {
-        "name": "Real Valladolid",
-        "score": 0
-      },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401882283",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Mallorca",
-        "score": 0
-      },
-      "away": {
-        "name": "Real Oviedo",
-        "score": 0
-      },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883065",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Real Sociedad II",
-        "score": 0
-      },
-      "away": {
-        "name": "Eldense",
-        "score": 0
-      },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
       "espnId": "401883066",
       "date": "2027-01-10",
       "state": "pre",
@@ -220381,51 +220516,6 @@
       },
       "away": {
         "name": "Eibar",
-        "score": 0
-      },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883067",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Ceuta",
-        "score": 0
-      },
-      "away": {
-        "name": "Girona",
         "score": 0
       },
       "round": 21,
@@ -220506,109 +220596,19 @@
       "players": []
     },
     {
-      "espnId": "401883069",
-      "date": "2027-01-10",
+      "espnId": "401883065",
+      "date": "2027-01-11",
       "state": "pre",
       "completed": false,
       "home": {
-        "name": "Almería",
+        "name": "Real Sociedad II",
         "score": 0
       },
       "away": {
-        "name": "Las Palmas",
+        "name": "Eldense",
         "score": 0
       },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883070",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "Albacete",
-        "score": 0
-      },
-      "away": {
-        "name": "FC Andorra",
-        "score": 0
-      },
-      "round": 21,
-      "lineups": {
-        "home": null,
-        "away": null
-      },
-      "events": [],
-      "teamStats": {
-        "home": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        },
-        "away": {
-          "possessionPct": null,
-          "totalShots": null,
-          "shotsOnTarget": null,
-          "foulsCommitted": null,
-          "yellowCards": null,
-          "redCards": null,
-          "wonCorners": null,
-          "offsides": null,
-          "saves": null
-        }
-      },
-      "players": []
-    },
-    {
-      "espnId": "401883298",
-      "date": "2027-01-10",
-      "state": "pre",
-      "completed": false,
-      "home": {
-        "name": "RC Celta Fortuna",
-        "score": 0
-      },
-      "away": {
-        "name": "Granada",
-        "score": 0
-      },
-      "round": 21,
+      "round": null,
       "lineups": {
         "home": null,
         "away": null
