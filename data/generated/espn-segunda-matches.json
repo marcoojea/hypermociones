@@ -1,12 +1,9 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-26T21:09:00.320Z",
+    "fetchedAt": "2026-12-27T00:52:47.502Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
-    "errors": [
-      "resumen 401882231: HTTP 504",
-      "resumen 401882977: HTTP 504"
-    ]
+    "errors": []
   },
   "matches": [
     {
