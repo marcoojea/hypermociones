@@ -4,13 +4,13 @@
     "sourceUrl": "https://github.com/dcaribou/transfermarkt-datasets",
     "license": "CC0-1.0",
     "datasetUpdatedAt": "2026-08-05",
-    "generatedAt": "2026-12-24T13:03:38.358Z",
+    "generatedAt": "2026-12-28T15:08:17.211Z",
     "performanceSeason": "2025/26",
     "methodVersion": "strict-market-link-v2",
-    "matchedPlayers": 268,
+    "matchedPlayers": 267,
     "playersWithPerformance": 0,
     "playersWithMarketValue": 227,
-    "catalogPlayers": 694,
+    "catalogPlayers": 693,
     "note": "El valor es una estimación publicada por la fuente, no un precio de Fantasy. Se conserva la fecha real de la última valoración y se aceptan solo nombres exactos o coincidencias asistidas por club, posición y edad."
   },
   "players": [
@@ -1067,14 +1067,6 @@
         "source": "Transfermarkt open dataset",
         "sourceUrl": "https://www.transfermarkt.co.uk/luken-beitia/profil/spieler/964190"
       },
-      "previousSeason": null
-    },
-    {
-      "playerId": "fd-player-3188012",
-      "sourcePlayerId": "979324",
-      "sourcePlayerName": "Eder García",
-      "matchMethod": "EXACT",
-      "marketValue": null,
       "previousSeason": null
     },
     {
