@@ -4,13 +4,13 @@
     "sourceUrl": "https://github.com/dcaribou/transfermarkt-datasets",
     "license": "CC0-1.0",
     "datasetUpdatedAt": "2026-08-05",
-    "generatedAt": "2026-12-28T15:08:17.211Z",
+    "generatedAt": "2026-12-31T13:46:17.934Z",
     "performanceSeason": "2025/26",
     "methodVersion": "strict-market-link-v2",
     "matchedPlayers": 267,
     "playersWithPerformance": 0,
     "playersWithMarketValue": 227,
-    "catalogPlayers": 693,
+    "catalogPlayers": 692,
     "note": "El valor es una estimación publicada por la fuente, no un precio de Fantasy. Se conserva la fecha real de la última valoración y se aceptan solo nombres exactos o coincidencias asistidas por club, posición y edad."
   },
   "players": [
