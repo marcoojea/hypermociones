@@ -1,9 +1,4539 @@
 {
   "metadata": {
-    "fetchedAt": "2027-01-01T03:22:50.456Z",
+    "fetchedAt": "2027-01-01T11:44:57.190Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
     "errors": []
   },
-  "injuries": []
+  "injuries": [
+    {
+      "teamName": "Almería",
+      "name": "Jesus Lopez",
+      "espnId": "28065",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Andrés Fernández",
+      "espnId": "87897",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Fernando Martínez",
+      "espnId": "161896",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Áron Yaakobishvili",
+      "espnId": "377529",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Jorge Pulido",
+      "espnId": "152557",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Rodrigo Ely",
+      "espnId": "155584",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Álex Muñoz",
+      "espnId": "178896",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Chumi",
+      "espnId": "268439",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Federico Bonini",
+      "espnId": "283833",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Daijiro Chirino",
+      "espnId": "297291",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Leonardo Lelo",
+      "espnId": "344843",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Marcos Luna Marcos Ruiz",
+      "espnId": "347438",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Andrej Popovic",
+      "espnId": "414761",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Daniel Sánchez",
+      "espnId": "3115619",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Ayouba Koné",
+      "espnId": "5326668",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Javi Muñoz",
+      "espnId": "214275",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Mikel Vesga",
+      "espnId": "222373",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Nicolás Melamed",
+      "espnId": "290565",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Sergio Arribas",
+      "espnId": "307917",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Guilherme Borges Guedes",
+      "espnId": "324005",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Quim Junyent",
+      "espnId": "376425",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Stefan Dzodic",
+      "espnId": "389437",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Kassoum Koné",
+      "espnId": "396775",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Ibrahim Kone",
+      "espnId": "41549",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Léo Baptistão",
+      "espnId": "175010",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Adri Embarba",
+      "espnId": "193130",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Miguel de la Fuente",
+      "espnId": "277717",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Álex Sola",
+      "espnId": "286167",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Jon Morcillo",
+      "espnId": "306578",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Brian Cipenga",
+      "espnId": "352285",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Thalys",
+      "espnId": "361458",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Almería",
+      "name": "Marciano Sanca",
+      "espnId": "361800",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Ander Cantero",
+      "espnId": "189960",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Bruno Alemán",
+      "espnId": "364743",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Cristian Torrelavid",
+      "espnId": "394375",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Marc Monedero",
+      "espnId": "395802",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Diego González",
+      "espnId": "398639",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Oier Luengo",
+      "espnId": "245822",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Gregorio Sierra",
+      "espnId": "259821",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Sergio González",
+      "espnId": "268602",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Ignasi Vilarrasa",
+      "espnId": "279554",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Brais Martínez",
+      "espnId": "331721",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Alberto Dadie",
+      "espnId": "333167",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Álex Lizancos",
+      "espnId": "375963",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Iván Martínez",
+      "espnId": "414055",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "David Hernáiz García",
+      "espnId": "3127908",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Pablo Galdames",
+      "espnId": "34390",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Curro",
+      "espnId": "231344",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Kevin Appin",
+      "espnId": "276262",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "José Gragera",
+      "espnId": "288761",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Unai Vencedor",
+      "espnId": "302945",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Saúl del Cerro",
+      "espnId": "332595",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "David González",
+      "espnId": "346404",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Santiago Lencina",
+      "espnId": "388441",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Marcelo Expósito",
+      "espnId": "388525",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Mario Cantero",
+      "espnId": "395588",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Victor Mollejo",
+      "espnId": "261183",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Fermín García",
+      "espnId": "279504",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Jon Karrikaburu",
+      "espnId": "324350",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Javi Llabrés",
+      "espnId": "331154",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Alex Fores",
+      "espnId": "343629",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Irian Ribas",
+      "espnId": "393967",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Burgos",
+      "name": "Pablo Sagredo García",
+      "espnId": "3127900",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Jon Mikel Magunagoitia",
+      "espnId": "290751",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Luis López",
+      "espnId": "304321",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Anaitz Arbilla",
+      "espnId": "150806",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Juan Bernat",
+      "espnId": "164194",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Unai Elgezabel",
+      "espnId": "231214",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Jair Amador Silos",
+      "espnId": "238894",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Álvaro Rodríguez Pérez",
+      "espnId": "251661",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Sergio Cubero",
+      "espnId": "300512",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Imanol García de Albéniz",
+      "espnId": "320987",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Arana",
+      "espnId": "354555",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Oier Llorente",
+      "espnId": "395603",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Haritz Ortuzar Mariño",
+      "espnId": "3132583",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Sergio Álvarez",
+      "espnId": "87963",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Lander Olaetxea",
+      "espnId": "224587",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Peru Nolaskoain",
+      "espnId": "271822",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Lucas Nuñez",
+      "espnId": "307986",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Jon Magunacelaya",
+      "espnId": "325010",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Iván Gil",
+      "espnId": "331283",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Aleix Garrido",
+      "espnId": "361257",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Ander Madariaga",
+      "espnId": "367721",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Jon Guruzeta",
+      "espnId": "376033",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Jon Bautista",
+      "espnId": "234335",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Pejiño",
+      "espnId": "270597",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Javier Martón",
+      "espnId": "324351",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Malcom Adu Ares",
+      "espnId": "347412",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Eric Pérez",
+      "espnId": "385027",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Carlos Lumbreras",
+      "espnId": "398861",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Elijah Gift",
+      "espnId": "418212",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eibar",
+      "name": "Iker Zubiría Azpiroz",
+      "espnId": "3133547",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Iván Cuéllar",
+      "espnId": "32501",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Arnau Tenas",
+      "espnId": "290043",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Lucas Bergstrom",
+      "espnId": "296406",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Toni Dols",
+      "espnId": "333922",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Alberto Moreno",
+      "espnId": "172998",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Luis Orejuela",
+      "espnId": "190569",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Martin Valjent",
+      "espnId": "193397",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Antonio Raíllo",
+      "espnId": "222333",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Toni Lato",
+      "espnId": "232275",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "John Donald",
+      "espnId": "311996",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Francisco Tafalla",
+      "espnId": "355398",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "David López",
+      "espnId": "371688",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Aboubaka Soumahoro",
+      "espnId": "381633",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Miguel Calatayud",
+      "espnId": "422183",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Iago Mendes Vicens",
+      "espnId": "3132293",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Álex Sala",
+      "espnId": "119310",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Sergi Darder",
+      "espnId": "165519",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Pablo Torre",
+      "espnId": "206110",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Manu Morlanes",
+      "espnId": "268753",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Antonio Sánchez",
+      "espnId": "279511",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Arnau Puigmal",
+      "espnId": "291437",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Daniel Luna",
+      "espnId": "302590",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Guille Fernández",
+      "espnId": "388286",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Jan Salas",
+      "espnId": "390026",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Jandro García",
+      "espnId": "415866",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Abdourahamane Diallo Conde",
+      "espnId": "3132297",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Alejandro Yerga González",
+      "espnId": "3132303",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Oriol Tejada Lladonet",
+      "espnId": "5333828",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Abdón Prats",
+      "espnId": "155935",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Adam Buksa",
+      "espnId": "257211",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Zito Luvumbo",
+      "espnId": "297035",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Fuentes",
+      "espnId": "331787",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Josep Cerdà",
+      "espnId": "354218",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Justin-Noel Kalumba",
+      "espnId": "361266",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Antoniu Roca",
+      "espnId": "368332",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Adrián Liso",
+      "espnId": "381682",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Mallorca",
+      "name": "Aimar Peña",
+      "espnId": "383176",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Raúl Lizoain",
+      "espnId": "153481",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Alberto Flores",
+      "espnId": "185100",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Íker García",
+      "espnId": "392986",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Sergio López",
+      "espnId": "173611",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Benedikt Gimber",
+      "espnId": "220716",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Diego Pampín",
+      "espnId": "264488",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Manu Lama",
+      "espnId": "312144",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Baila Diallo",
+      "espnId": "313347",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Pau Casadesús",
+      "espnId": "332011",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Diego Hormigo",
+      "espnId": "356227",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Juanjo",
+      "espnId": "412251",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Bourama Dembelé",
+      "espnId": "423021",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Pablo Jimenez Valverde",
+      "espnId": "3094407",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Ángelo García Hidalgo",
+      "espnId": "3128636",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Gerard Gumbau",
+      "espnId": "186181",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Rubén Alcaraz",
+      "espnId": "214317",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Pedro Alemañ",
+      "espnId": "330246",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Mario Jiménez Gambin",
+      "espnId": "409385",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Dylan Rodríguez Vellisca",
+      "espnId": "3094331",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Manuel Maza Barranco",
+      "espnId": "3140846",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "José Arnaiz",
+      "espnId": "229522",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Kader Bamba",
+      "espnId": "269263",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Alejandro Marqués",
+      "espnId": "271900",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Jorge Pascual Medina",
+      "espnId": "343634",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Sergio Rodelas",
+      "espnId": "384447",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Owen Emeka",
+      "espnId": "3094492",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Granada",
+      "name": "Chinaza Marvellous Onouha Okonyia",
+      "espnId": "3128637",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Paulo Gazzaniga",
+      "espnId": "164469",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Sergi Puig",
+      "espnId": "259908",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Vladyslav Krapyvtsov",
+      "espnId": "367976",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Jordi Danso",
+      "espnId": "399407",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Álex Moreno",
+      "espnId": "30377",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "David López",
+      "espnId": "160740",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Abdul Mumin",
+      "espnId": "241139",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Mateu Morey",
+      "espnId": "265992",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Alejandro Francés",
+      "espnId": "297825",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Javier Boñar",
+      "espnId": "373877",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Mauro Furtado",
+      "espnId": "403881",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Gibert Jordana",
+      "espnId": "409290",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Antonio Salguero",
+      "espnId": "413599",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Holmes Zamorano",
+      "espnId": "422939",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Guillem Badía Gutiérrez",
+      "espnId": "3118648",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Donny van de Beek",
+      "espnId": "215717",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Fran Beltrán",
+      "espnId": "242383",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Unai Hernandez",
+      "espnId": "279748",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Ivan Ruiz Morante",
+      "espnId": "297369",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Yáser Asprilla",
+      "espnId": "311056",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Izan González",
+      "espnId": "375753",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Lancinet Kourouma",
+      "espnId": "384393",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Cristhian Stuani",
+      "espnId": "113737",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Portu",
+      "espnId": "152166",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Carles Pérez",
+      "espnId": "261468",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Abel Ruiz",
+      "espnId": "261613",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Bryan Gil",
+      "espnId": "284429",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Vladyslav Vanat",
+      "espnId": "314176",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Juan Arango",
+      "espnId": "372151",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Jastin García",
+      "espnId": "372324",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Mohammed Hamony",
+      "espnId": "376336",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Oleksandr Pishchur",
+      "espnId": "406305",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Javier Sarasa",
+      "espnId": "411877",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Girona",
+      "name": "Alex Cantarell Rull",
+      "espnId": "3139006",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Iker Álvarez",
+      "espnId": "24278",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Guilherme Fernandes",
+      "espnId": "362882",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Alejandro Arevalo",
+      "espnId": "390844",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Nélson Monte",
+      "espnId": "141666",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Rubén González",
+      "espnId": "240592",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Carlos Albarrán",
+      "espnId": "264083",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Álex Martín",
+      "espnId": "289625",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Franck Fomeyem",
+      "espnId": "300765",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Diego Bri",
+      "espnId": "303809",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Dani Tasende",
+      "espnId": "332007",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Juan Gutiérrez",
+      "espnId": "347358",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Egoitz Muñoz",
+      "espnId": "378408",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Daniel Budesca",
+      "espnId": "381110",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Álex López",
+      "espnId": "393463",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Jacobo Martí",
+      "espnId": "412147",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Isma Ruiz",
+      "espnId": "108464",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Theo Zidane",
+      "espnId": "297164",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Damián",
+      "espnId": "312005",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Youssouf Diarra",
+      "espnId": "354360",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Borja García Criado",
+      "espnId": "3116693",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Adilson",
+      "espnId": "300214",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Cristian Carracedo",
+      "espnId": "300285",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Kevin Villodres",
+      "espnId": "311040",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Percan",
+      "espnId": "331812",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Ibai Sanz",
+      "espnId": "353812",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Enol Rodríguez",
+      "espnId": "359361",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Salim El Jebari",
+      "espnId": "363063",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Córdoba",
+      "name": "Adnane Ghailan",
+      "espnId": "395130",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Álvaro Aceves",
+      "espnId": "347431",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Lucas Lavagnino",
+      "espnId": "361401",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Daniel Martín",
+      "espnId": "388809",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Hugo Wauthier",
+      "espnId": "409246",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Daniel Tejero Casado",
+      "espnId": "3125554",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Carlos Clerc",
+      "espnId": "168363",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Homam Ahmed",
+      "espnId": "272874",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Miguel Rubio",
+      "espnId": "273291",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Pablo Tomeo",
+      "espnId": "324949",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Trilli",
+      "espnId": "331988",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Ramón Martínez",
+      "espnId": "332089",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Guillermo Bueno",
+      "espnId": "340464",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "David Torres",
+      "espnId": "347433",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Iván Garriel",
+      "espnId": "367677",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Alejandro Galdeano",
+      "espnId": "409248",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Ryotaro Ito",
+      "espnId": "236070",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Julien Ponceau",
+      "espnId": "276450",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Stanko Juric",
+      "espnId": "276578",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Mathis Lachuer",
+      "espnId": "313340",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Thiago Ojeda",
+      "espnId": "318125",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Álex Balboa",
+      "espnId": "332009",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Daniel Pérez",
+      "espnId": "353854",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Víctor Fernández",
+      "espnId": "367679",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Marcos Parriego",
+      "espnId": "403591",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Iván Alejo",
+      "espnId": "206473",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Kaj de Rooij",
+      "espnId": "271345",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Tai Abed",
+      "espnId": "324954",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Luis Rodriguez",
+      "espnId": "331411",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Juan Latasa",
+      "espnId": "335235",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Yeray Cabanzón",
+      "espnId": "353477",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Victor Barberà",
+      "espnId": "363540",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Robin Van Duiven",
+      "espnId": "364090",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Adrián Arnun",
+      "espnId": "371617",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Brain Obosso",
+      "espnId": "422017",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Tomás Fernández Sabatini",
+      "espnId": "3111397",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Valladolid",
+      "name": "Hugo Calvo Vadillo",
+      "espnId": "3125552",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Rubén Yáñez",
+      "espnId": "192718",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Egoitz Arana",
+      "espnId": "333166",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Fernando Vega",
+      "espnId": "5335307",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Pablo García",
+      "espnId": "46803",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Alex Diego",
+      "espnId": "77179",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Pablo Vázquez",
+      "espnId": "128372",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Jorge",
+      "espnId": "209736",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Emanuel Gularte",
+      "espnId": "217524",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Guillermo Rosas",
+      "espnId": "303933",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Diego Sanchez",
+      "espnId": "341498",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Andrés Cuenca",
+      "espnId": "376421",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Aimar Duñabeitia",
+      "espnId": "388802",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Iker Martínez",
+      "espnId": "389359",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Mamadou Loum",
+      "espnId": "124228",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Àlex Corredera",
+      "espnId": "261615",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Hugo Guillamón",
+      "espnId": "265985",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "César Gelabert",
+      "espnId": "265991",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Konrad De La Fuente",
+      "espnId": "287498",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Gaspar Campos",
+      "espnId": "303829",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Nacho Martínez",
+      "espnId": "311586",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Manu Rodríguez",
+      "espnId": "394376",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Christian Ferreres",
+      "espnId": "414177",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Bruno Rubio",
+      "espnId": "415368",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Mata",
+      "espnId": "422029",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Juan Otero",
+      "espnId": "206554",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Nikita Iosifov",
+      "espnId": "304369",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Antonio Casas",
+      "espnId": "331786",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Andrés Ferrari",
+      "espnId": "359913",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Alejo Sarco",
+      "espnId": "371484",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Enol Prendes",
+      "espnId": "409509",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Sporting Gijón",
+      "name": "Miguel Conde",
+      "espnId": "421249",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jorge Valverde",
+      "espnId": "136272",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Caro",
+      "espnId": "239387",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Adri Suárez",
+      "espnId": "406376",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Eduard Mohedano Serrano",
+      "espnId": "3142101",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Álex Suárez",
+      "espnId": "121611",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Nicholas Opoku",
+      "espnId": "256836",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Enrique Clemente",
+      "espnId": "292217",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Marvin",
+      "espnId": "307916",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Giovanni Bonfanti",
+      "espnId": "335952",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Juanma Herzog",
+      "espnId": "367729",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Andrés Rodríguez",
+      "espnId": "375799",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Valentín Pezzolesi",
+      "espnId": "388727",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Aidán Pieter Pérez Kraaijeveld",
+      "espnId": "3140807",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Rachid Saiah Bouchaiba",
+      "espnId": "3140808",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Adrián Rodríguez Del Rosario",
+      "espnId": "3144268",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Sergio Ruiz",
+      "espnId": "184759",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Viti",
+      "espnId": "236458",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Enzo Loiodice",
+      "espnId": "272870",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Iván Jaime",
+      "espnId": "280489",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Kirian Rodríguez",
+      "espnId": "288936",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Manu Fuster",
+      "espnId": "292774",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Ale García",
+      "espnId": "325873",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Edward Cedeño",
+      "espnId": "363153",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Iñaki González",
+      "espnId": "367731",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Aboubacar Bassinga",
+      "espnId": "379136",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jeremía Recoba",
+      "espnId": "380670",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Mateo Acimovic",
+      "espnId": "387901",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Aimar Domínguez Rodríguez",
+      "espnId": "3145646",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Sergio Viera García",
+      "espnId": "5326095",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jesé",
+      "espnId": "162453",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jefté",
+      "espnId": "165671",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Sandro",
+      "espnId": "188165",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Elias Romero",
+      "espnId": "241461",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Taisei Miyashiro",
+      "espnId": "265959",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Adam Arvelo",
+      "espnId": "409288",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Iván Medina",
+      "espnId": "414085",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Rafa Cruz",
+      "espnId": "422046",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jeredian José López Méndez",
+      "espnId": "5333407",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Las Palmas",
+      "name": "Jorge Cruz Suárez",
+      "espnId": "5339186",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Marc Vidal",
+      "espnId": "138674",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Diego Fuoli",
+      "espnId": "306293",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Jose Ortega",
+      "espnId": "311302",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Manel Estévez Rubio",
+      "espnId": "3129557",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Edgar González",
+      "espnId": "128669",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Juan Carlos Lázaro Cervera",
+      "espnId": "242434",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Pipa",
+      "espnId": "260245",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Gerard Fornés",
+      "espnId": "300270",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Miquel Codina",
+      "espnId": "356085",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "José Luis Català Vázquez",
+      "espnId": "376662",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Roger Farrerons Vila",
+      "espnId": "3132936",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Óscar Sanz",
+      "espnId": "155283",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Pere Pons",
+      "espnId": "178565",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Arthur Bonaldo",
+      "espnId": "253008",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Quadri Liameed",
+      "espnId": "287445",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Alain Ribeiro",
+      "espnId": "300303",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Eneko Aguilar",
+      "espnId": "300776",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Urri",
+      "espnId": "345216",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Javi López",
+      "espnId": "347354",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Yussif Owusu",
+      "espnId": "388399",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Samuel Bauló Mejías",
+      "espnId": "5333817",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Nikolai Óbolo",
+      "espnId": "218510",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Yanis Rahmani",
+      "espnId": "245840",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Nicholas Gioacchini",
+      "espnId": "296749",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Ton Ripoll",
+      "espnId": "300272",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Ángel Baena",
+      "espnId": "303843",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Joel Priego",
+      "espnId": "307709",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Patrick Nuamah",
+      "espnId": "346850",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Gastón Valles",
+      "espnId": "380822",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Xavi Moreno",
+      "espnId": "403617",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Quim Utgés",
+      "espnId": "412261",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "CD Sabadell",
+      "name": "Fran Rivera Clavero",
+      "espnId": "3100035",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Dani Martín",
+      "espnId": "264077",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Oier Gastesi",
+      "espnId": "388804",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Gabriel Lozano",
+      "espnId": "400058",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Marc Mateu",
+      "espnId": "130137",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "José León",
+      "espnId": "204899",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Anthony Landázuri",
+      "espnId": "235018",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "David Rodríguez Ramos",
+      "espnId": "308453",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Roko Jureskin",
+      "espnId": "346838",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Neal Viereck",
+      "espnId": "355507",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "César Álvarez",
+      "espnId": "377597",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Sergio Fernández",
+      "espnId": "407346",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Joel Pérez Ramirez",
+      "espnId": "5335306",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Víctor Manuel De León Hernández",
+      "espnId": "5337616",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Jesús Álvarez",
+      "espnId": "102805",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Juanjo",
+      "espnId": "185866",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Mauro Pittón",
+      "espnId": "220073",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Nacho Gil",
+      "espnId": "231574",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Martin Pecar",
+      "espnId": "311533",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Anes Krdzalic",
+      "espnId": "363722",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Daniel Fernández",
+      "espnId": "384650",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Fabricio",
+      "espnId": "412263",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Yerover Gómez Vera",
+      "espnId": "5336690",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Gerard Valentín",
+      "espnId": "222379",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Enric Gallego",
+      "espnId": "276634",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Jesús De Miguel",
+      "espnId": "279899",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Christian Gomis",
+      "espnId": "322156",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Grant-Leon Ranos",
+      "espnId": "323935",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Iván Chapela",
+      "espnId": "324482",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Noel López",
+      "espnId": "331987",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Alassán Manjam Gutiérrez",
+      "espnId": "350640",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Francisco Sabina",
+      "espnId": "392576",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Baba Diocou",
+      "espnId": "412103",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Tenerife",
+      "name": "Óscar Bazaga",
+      "espnId": "420149",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Juan Palomares",
+      "espnId": "331424",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Ramon Vila",
+      "espnId": "354450",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "David Bernabeu",
+      "espnId": "394916",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Javier Olaizola",
+      "espnId": "11719",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Iker Ortega",
+      "espnId": "310837",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Jesus Clemente",
+      "espnId": "311264",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Juan Larios",
+      "espnId": "325545",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Jordi Martín",
+      "espnId": "331710",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Floris Smand",
+      "espnId": "346837",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Álex Serra",
+      "espnId": "375724",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Julien Yanda",
+      "espnId": "396893",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "David Ruiz Montero",
+      "espnId": "412135",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Iker Carbonell García",
+      "espnId": "3124537",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Antonio David Marín Fernández",
+      "espnId": "3129707",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Justin Smith",
+      "espnId": "113146",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Javier Martínez",
+      "espnId": "278205",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Roberto López",
+      "espnId": "308145",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Marcos Bustillo",
+      "espnId": "354251",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Borja Calvo",
+      "espnId": "354252",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Carlos Guirao",
+      "espnId": "389266",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Guillermo Macho",
+      "espnId": "393755",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "David Rodríguez",
+      "espnId": "413397",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Cristian Amarillo Bleda",
+      "espnId": "3128091",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Fidel",
+      "espnId": "147491",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Waldo Rubio",
+      "espnId": "269583",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Manuel Nieto",
+      "espnId": "299935",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Jorge Rastrojo",
+      "espnId": "374618",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Aingeru Olabarrieta",
+      "espnId": "377833",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Pau Cabanes",
+      "espnId": "384544",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Mariano Carmona",
+      "espnId": "395201",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Álex Ibarrondo",
+      "espnId": "407406",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Eldense",
+      "name": "Dinis Rodrigues",
+      "espnId": "407541",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Pau López",
+      "espnId": "203061",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Nico Ratti",
+      "espnId": "207729",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Jesús Owono",
+      "espnId": "287165",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Diego Alende",
+      "espnId": "219073",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Andoni López",
+      "espnId": "236593",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Thomas Carrique",
+      "espnId": "267058",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Marti Vila Garcia",
+      "espnId": "278214",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Gael Alonso",
+      "espnId": "319228",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Marc Bombardó",
+      "espnId": "347509",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Lautaro Spatz",
+      "espnId": "354532",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Juan Sebastian Serrano",
+      "espnId": "370603",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Sergio Molina",
+      "espnId": "171552",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Randy Schneider",
+      "espnId": "320854",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Théo Le Normand",
+      "espnId": "323742",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Jordi Cano",
+      "espnId": "331370",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Nacho Quintana",
+      "espnId": "332016",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Efe Akman",
+      "espnId": "345239",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Hugo Solozabal",
+      "espnId": "353815",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Marc Domenech",
+      "espnId": "389455",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Diego Diaz",
+      "espnId": "396027",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Tiago Olmedo Vila",
+      "espnId": "3128000",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Stefan Golubović",
+      "espnId": "259097",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Lautaro De León",
+      "espnId": "310973",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Enes Sali",
+      "espnId": "324809",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Moró Sidibe",
+      "espnId": "331382",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Julian Rijkhoff",
+      "espnId": "344667",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "FC Andorra",
+      "name": "Álex Calvo",
+      "espnId": "359907",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Raúl Fernández",
+      "espnId": "113097",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Luca Zidane",
+      "espnId": "225561",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Alejandro González Gorrin",
+      "espnId": "355379",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Nico Lozano",
+      "espnId": "415245",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Gonzalo Aguilar",
+      "espnId": "123864",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Ignasi Miquel",
+      "espnId": "153442",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Rubén Peña",
+      "espnId": "177803",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Álvaro Tejero",
+      "espnId": "231405",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Francisco Montero",
+      "espnId": "276650",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Enric Franquesa",
+      "espnId": "290824",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Ruben Pulido Peñas",
+      "espnId": "300350",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Marvel",
+      "espnId": "356366",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Álex Fita",
+      "espnId": "389451",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Sulaiman Mulumba",
+      "espnId": "3135236",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Diego Pérez Moreno",
+      "espnId": "5327777",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Dani Rodríguez",
+      "espnId": "144587",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Amadou Diawara",
+      "espnId": "224418",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Miguel Atienza",
+      "espnId": "264124",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Zico Buurmeester",
+      "espnId": "306400",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Yassine Kechta",
+      "espnId": "319290",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Jorge Herrero",
+      "espnId": "418974",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Álvaro Morata",
+      "espnId": "154446",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Serge Patrick Njoh",
+      "espnId": "260078",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Álex Millán",
+      "espnId": "312013",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Ismaël Gharbi",
+      "espnId": "317473",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Naim García",
+      "espnId": "325005",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Álex Sancris",
+      "espnId": "354342",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Suleiman El Haddadi Mohamed",
+      "espnId": "395585",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Andrés Campos",
+      "espnId": "406399",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Unax Del Cura",
+      "espnId": "418538",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Alfred Gøthler",
+      "espnId": "3099572",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Leganés",
+      "name": "Jorge Martínez Jiménez",
+      "espnId": "5326033",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Diego Mariño",
+      "espnId": "140342",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Carlos Marín",
+      "espnId": "240648",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Mario Ramos",
+      "espnId": "311576",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Javier Moreno",
+      "espnId": "101307",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Jesús Vallejo",
+      "espnId": "209592",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Lluis López",
+      "espnId": "236153",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Fran Gamez",
+      "espnId": "276637",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Carlos Neva",
+      "espnId": "283862",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Pepe Sanchez",
+      "espnId": "300877",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Lorenzo Aguado",
+      "espnId": "388337",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Joaquín Domingo",
+      "espnId": "399605",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Daniel Bernabeu",
+      "espnId": "403331",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Antonio Velilla",
+      "espnId": "409512",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Vicente Vidal",
+      "espnId": "414348",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Alvaro Pastor Castilla",
+      "espnId": "5335225",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Agus Medina",
+      "espnId": "207352",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Victor San Bartolomé",
+      "espnId": "274015",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Antonio Pacheco Ruiz",
+      "espnId": "297361",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Ortu",
+      "espnId": "331513",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Capi",
+      "espnId": "371567",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Javi Villar",
+      "espnId": "374612",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Antonio Moreno",
+      "espnId": "411953",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Diego Rodríguez Rivas",
+      "espnId": "3129106",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Higinio Marín",
+      "espnId": "178547",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Antonio Puertas",
+      "espnId": "184803",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Munir El Haddadi",
+      "espnId": "193782",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "José Corpas",
+      "espnId": "264181",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Samuel Obeng",
+      "espnId": "279526",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Mario Soberón",
+      "espnId": "279697",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Roberto González",
+      "espnId": "282682",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Víctor Valverde Da Silva",
+      "espnId": "356770",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Álex Rubio",
+      "espnId": "375419",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Agustín Albarracín",
+      "espnId": "381354",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Tomás Inglés",
+      "espnId": "394362",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Fabio Garcia-Moreno",
+      "espnId": "423018",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Albacete",
+      "name": "Miguel Scott Belem Escribano",
+      "espnId": "5332935",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Aitor Fraga",
+      "espnId": "368327",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Lander Olasagasti",
+      "espnId": "406381",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Theo Folgado",
+      "espnId": "409481",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Daniel Galilea Tellaeche",
+      "espnId": "3133680",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Kazunari Kita",
+      "espnId": "360178",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Iñaki Rupérez",
+      "espnId": "379457",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Luken Beitia",
+      "espnId": "396607",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Jon Balda",
+      "espnId": "396608",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Unax Agote",
+      "espnId": "406377",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Iker Ropero",
+      "espnId": "406380",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Jon Garro",
+      "espnId": "406386",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Iker Calderon",
+      "espnId": "411583",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Unax Larrañaga",
+      "espnId": "415441",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Beñat Isasa Torrea",
+      "espnId": "3127974",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Peru Larrañaga Vázquez",
+      "espnId": "3133188",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Alex Lebarbier",
+      "espnId": "366886",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Jon Eceizabarrena",
+      "espnId": "406385",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Gorka Gorosabel",
+      "espnId": "406389",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Tomás Carbonell",
+      "espnId": "406396",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Ibai Aguirre",
+      "espnId": "410486",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Joan Oleaga",
+      "espnId": "411582",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Oihan Telletxea Sein",
+      "espnId": "3127973",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Sydney Osazuwa",
+      "espnId": "378292",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Daniel Díaz",
+      "espnId": "387496",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Ekain Orobengoa",
+      "espnId": "396609",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Arkaitz Mariezkurrena",
+      "espnId": "396610",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Alex Marchal",
+      "espnId": "396613",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Gorka Carrera",
+      "espnId": "406383",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Javier Soroeta",
+      "espnId": "406384",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Lander Astiazarán",
+      "espnId": "406390",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Andrews Adjabeng",
+      "espnId": "418089",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Eloy Nebreda Martinez",
+      "espnId": "3097208",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Hodei Garitaonaindia Uriarte",
+      "espnId": "3133669",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Real Sociedad II",
+      "name": "Xuban Fernández Isasa",
+      "espnId": "3133676",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Coke Carrillo",
+      "espnId": "329669",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Caio Albado Barone",
+      "espnId": "357201",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Marcos González",
+      "espnId": "376424",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Joel Lopez Salguero",
+      "espnId": "308763",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Jan Oliveras",
+      "espnId": "333981",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Alexis Olmedo",
+      "espnId": "388287",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Seyni Ndiaye",
+      "espnId": "408018",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Pablo Meixús",
+      "espnId": "414291",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Anxo Rodríguez",
+      "espnId": "421889",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Diego Lopez",
+      "espnId": "422488",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Anthony Michel Khayat",
+      "espnId": "3100791",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Frank Germain Jonathan Miller",
+      "espnId": "3100792",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Pablo Gavián Alonso",
+      "espnId": "3100793",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Enrique Ribes",
+      "espnId": "3100794",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Mateo Sobral",
+      "espnId": "3101284",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Raúl Chirveches Sánchez",
+      "espnId": "5323812",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Hugo López",
+      "espnId": "194253",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Stefan Bajcetic",
+      "espnId": "330605",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Hugo Cuenca",
+      "espnId": "365843",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Adrià Capdevila",
+      "espnId": "374626",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Aldrine Kibet",
+      "espnId": "386167",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Óscar Marcos",
+      "espnId": "405521",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Andrés Antañón",
+      "espnId": "414292",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Hugo Burcio",
+      "espnId": "414293",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Noah Rodríguez Guallar",
+      "espnId": "3100798",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "David Sueiro Muiños",
+      "espnId": "3143478",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Pablo Rodríguez Dominguez",
+      "espnId": "5327287",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Alvaro Marin",
+      "espnId": "367442",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Vladimir Silva",
+      "espnId": "411412",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Ángel Arcos",
+      "espnId": "415036",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Bernard Sarppong Somuah",
+      "espnId": "3100789",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Jorge Pérez-Lafuente Rey",
+      "espnId": "3100796",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "RC Celta Fortuna",
+      "name": "Angel Davila Outerelo",
+      "espnId": "3107949",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "David Gil",
+      "espnId": "195604",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Jokin Ezkieta",
+      "espnId": "209578",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Rubén Domínguez",
+      "espnId": "400253",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Giorgi Gocholeishvili",
+      "espnId": "306347",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Kenan Toubibou",
+      "espnId": "319121",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Cristian Gutiérrez",
+      "espnId": "331977",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Bojan Kovacevic",
+      "espnId": "342140",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Beñat De Jesús",
+      "espnId": "374633",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Juan Díaz",
+      "espnId": "397417",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Sergio Arribas",
+      "espnId": "399240",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Manuel Fernández",
+      "espnId": "409477",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Noah Ukwuije",
+      "espnId": "415372",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "César Díaz Camacho",
+      "espnId": "3095320",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Manuel Rivera Domínguez",
+      "espnId": "3105656",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Roberto Rosado Márquez",
+      "espnId": "3105657",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Javi Ontiveros",
+      "espnId": "230894",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Jandro Orellana",
+      "espnId": "290048",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Marc-Oliver Doué",
+      "espnId": "291262",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Aimen Moueffek",
+      "espnId": "291401",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Damián Rodríguez",
+      "espnId": "341269",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Dilan Zárate",
+      "espnId": "387838",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Ibon Sánchez",
+      "espnId": "411758",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Juan Gavilán Gil",
+      "espnId": "5335305",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Iuri Tabatadze",
+      "espnId": "289438",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Urko Izeta",
+      "espnId": "354205",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Gonzalo Petit",
+      "espnId": "361366",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Antonio Cordero",
+      "espnId": "375875",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Borja Vázquez",
+      "espnId": "384598",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Vladyslav Kopotun",
+      "espnId": "394420",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "García Pascual",
+      "espnId": "397997",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Efe Ugiagbe",
+      "espnId": "409298",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Cádiz",
+      "name": "Raúl Martínez Martínez",
+      "espnId": "5335304",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Pedro López",
+      "espnId": "183413",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Guillermo",
+      "espnId": "218218",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Ayoube Akabou",
+      "espnId": "372092",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Carlos Hernández",
+      "espnId": "175089",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Matos",
+      "espnId": "223097",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Redru",
+      "espnId": "261110",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Adrián Lapeña Ruíz",
+      "espnId": "290832",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "José Antonio Abad",
+      "espnId": "300216",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Alex Petxarromán",
+      "espnId": "320874",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Capa",
+      "espnId": "354257",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "José Miguel Gómez Bapori",
+      "espnId": "3128491",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Daniel Mas Soria",
+      "espnId": "3128492",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Magno Alexander Murillo Arboleda",
+      "espnId": "3128503",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Yann Bodiger",
+      "espnId": "207568",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Anuar",
+      "espnId": "213068",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Kuki Zalazar",
+      "espnId": "250658",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Cedric Teguia",
+      "espnId": "276645",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Alejandro Camacho",
+      "espnId": "279875",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Alejandro Meléndez",
+      "espnId": "300952",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Edgar Sevikyan",
+      "espnId": "311104",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Joaquín Felipe González Rodríguez",
+      "espnId": "354788",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Marino Illescas",
+      "espnId": "357345",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Mawuli Mensah",
+      "espnId": "369841",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Kenneth Mamah",
+      "espnId": "387345",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Adrián Romero",
+      "espnId": "409801",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Gabriel Okoro",
+      "espnId": "419964",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Arick Betancourt",
+      "espnId": "420359",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Abraham Bueno Espinosa",
+      "espnId": "3141586",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Jordi Escobar",
+      "espnId": "276349",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Kialy Kone",
+      "espnId": "331653",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Omar Sadik",
+      "espnId": "376041",
+      "status": "inactive",
+      "detail": null
+    },
+    {
+      "teamName": "Ceuta",
+      "name": "Umaru",
+      "espnId": "402185",
+      "status": "inactive",
+      "detail": null
+    }
+  ]
 }
