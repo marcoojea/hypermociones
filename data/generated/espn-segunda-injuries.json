@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetchedAt": "2027-01-02T07:19:49.082Z",
+    "fetchedAt": "2027-01-02T14:39:45.056Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
     "errors": []
@@ -218,78 +218,8 @@
     },
     {
       "teamName": "Eibar",
-      "name": "Jon Mikel Magunagoitia",
-      "espnId": "290751",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
       "name": "Luis López",
       "espnId": "304321",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Anaitz Arbilla",
-      "espnId": "150806",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Juan Bernat",
-      "espnId": "164194",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Unai Elgezabel",
-      "espnId": "231214",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Jair Amador Silos",
-      "espnId": "238894",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Álvaro Rodríguez Pérez",
-      "espnId": "251661",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Sergio Cubero",
-      "espnId": "300512",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Imanol García de Albéniz",
-      "espnId": "320987",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Arana",
-      "espnId": "354555",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Oier Llorente",
-      "espnId": "395603",
       "status": "inactive",
       "detail": null
     },
@@ -309,78 +239,8 @@
     },
     {
       "teamName": "Eibar",
-      "name": "Lander Olaetxea",
-      "espnId": "224587",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Peru Nolaskoain",
-      "espnId": "271822",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
       "name": "Lucas Nuñez",
       "espnId": "307986",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Jon Magunacelaya",
-      "espnId": "325010",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Iván Gil",
-      "espnId": "331283",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Aleix Garrido",
-      "espnId": "361257",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Ander Madariaga",
-      "espnId": "367721",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Jon Guruzeta",
-      "espnId": "376033",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Jon Bautista",
-      "espnId": "234335",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Pejiño",
-      "espnId": "270597",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Javier Martón",
-      "espnId": "324351",
       "status": "inactive",
       "detail": null
     },
@@ -393,22 +253,8 @@
     },
     {
       "teamName": "Eibar",
-      "name": "Eric Pérez",
-      "espnId": "385027",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
       "name": "Carlos Lumbreras",
       "espnId": "398861",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Eibar",
-      "name": "Elijah Gift",
-      "espnId": "418212",
       "status": "inactive",
       "detail": null
     },
@@ -1065,43 +911,8 @@
     },
     {
       "teamName": "CD Sabadell",
-      "name": "Marc Vidal",
-      "espnId": "138674",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Diego Fuoli",
-      "espnId": "306293",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Jose Ortega",
-      "espnId": "311302",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
       "name": "Manel Estévez Rubio",
       "espnId": "3129557",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Edgar González",
-      "espnId": "128669",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Juan Carlos Lázaro Cervera",
-      "espnId": "242434",
       "status": "inactive",
       "detail": null
     },
@@ -1114,92 +925,8 @@
     },
     {
       "teamName": "CD Sabadell",
-      "name": "Gerard Fornés",
-      "espnId": "300270",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Miquel Codina",
-      "espnId": "356085",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "José Luis Català Vázquez",
-      "espnId": "376662",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
       "name": "Roger Farrerons Vila",
       "espnId": "3132936",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Óscar Sanz",
-      "espnId": "155283",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Pere Pons",
-      "espnId": "178565",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Arthur Bonaldo",
-      "espnId": "253008",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Quadri Liameed",
-      "espnId": "287445",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Alain Ribeiro",
-      "espnId": "300303",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Eneko Aguilar",
-      "espnId": "300776",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Urri",
-      "espnId": "345216",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Javi López",
-      "espnId": "347354",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Yussif Owusu",
-      "espnId": "388399",
       "status": "inactive",
       "detail": null
     },
@@ -1212,43 +939,8 @@
     },
     {
       "teamName": "CD Sabadell",
-      "name": "Nikolai Óbolo",
-      "espnId": "218510",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Yanis Rahmani",
-      "espnId": "245840",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
       "name": "Nicholas Gioacchini",
       "espnId": "296749",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Ton Ripoll",
-      "espnId": "300272",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Ángel Baena",
-      "espnId": "303843",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Joel Priego",
-      "espnId": "307709",
       "status": "inactive",
       "detail": null
     },
@@ -1270,13 +962,6 @@
       "teamName": "CD Sabadell",
       "name": "Xavi Moreno",
       "espnId": "403617",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "CD Sabadell",
-      "name": "Quim Utgés",
-      "espnId": "412261",
       "status": "inactive",
       "detail": null
     },
@@ -1947,85 +1632,8 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Lander Olasagasti",
-      "espnId": "406381",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Theo Folgado",
       "espnId": "409481",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Daniel Galilea Tellaeche",
-      "espnId": "3133680",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Kazunari Kita",
-      "espnId": "360178",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Iñaki Rupérez",
-      "espnId": "379457",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Luken Beitia",
-      "espnId": "396607",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Jon Balda",
-      "espnId": "396608",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Unax Agote",
-      "espnId": "406377",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Iker Ropero",
-      "espnId": "406380",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Jon Garro",
-      "espnId": "406386",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Iker Calderon",
-      "espnId": "411583",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Unax Larrañaga",
-      "espnId": "415441",
       "status": "inactive",
       "detail": null
     },
@@ -2052,27 +1660,6 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Jon Eceizabarrena",
-      "espnId": "406385",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Gorka Gorosabel",
-      "espnId": "406389",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Tomás Carbonell",
-      "espnId": "406396",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Ibai Aguirre",
       "espnId": "410486",
       "status": "inactive",
@@ -2080,22 +1667,8 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Joan Oleaga",
-      "espnId": "411582",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Oihan Telletxea Sein",
       "espnId": "3127973",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Sydney Osazuwa",
-      "espnId": "378292",
       "status": "inactive",
       "detail": null
     },
@@ -2115,43 +1688,8 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Arkaitz Mariezkurrena",
-      "espnId": "396610",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Alex Marchal",
-      "espnId": "396613",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Gorka Carrera",
       "espnId": "406383",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Javier Soroeta",
-      "espnId": "406384",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Lander Astiazarán",
-      "espnId": "406390",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Andrews Adjabeng",
-      "espnId": "418089",
       "status": "inactive",
       "detail": null
     },
