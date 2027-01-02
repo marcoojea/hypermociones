@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetchedAt": "2027-01-02T14:39:45.056Z",
+    "fetchedAt": "2027-01-02T19:46:56.859Z",
     "source": "ESPN (API no oficial)",
     "season": "2026-27",
     "errors": []
@@ -15,34 +15,6 @@
     },
     {
       "teamName": "Almería",
-      "name": "Andrés Fernández",
-      "espnId": "87897",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Fernando Martínez",
-      "espnId": "161896",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Áron Yaakobishvili",
-      "espnId": "377529",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Jorge Pulido",
-      "espnId": "152557",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
       "name": "Rodrigo Ely",
       "espnId": "155584",
       "status": "inactive",
@@ -50,43 +22,8 @@
     },
     {
       "teamName": "Almería",
-      "name": "Álex Muñoz",
-      "espnId": "178896",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Chumi",
-      "espnId": "268439",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Federico Bonini",
-      "espnId": "283833",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
       "name": "Daijiro Chirino",
       "espnId": "297291",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Leonardo Lelo",
-      "espnId": "344843",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Marcos Luna Marcos Ruiz",
-      "espnId": "347438",
       "status": "inactive",
       "detail": null
     },
@@ -113,36 +50,8 @@
     },
     {
       "teamName": "Almería",
-      "name": "Javi Muñoz",
-      "espnId": "214275",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
       "name": "Mikel Vesga",
       "espnId": "222373",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Nicolás Melamed",
-      "espnId": "290565",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Sergio Arribas",
-      "espnId": "307917",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Guilherme Borges Guedes",
-      "espnId": "324005",
       "status": "inactive",
       "detail": null
     },
@@ -164,48 +73,6 @@
       "teamName": "Almería",
       "name": "Ibrahim Kone",
       "espnId": "41549",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Léo Baptistão",
-      "espnId": "175010",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Adri Embarba",
-      "espnId": "193130",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Miguel de la Fuente",
-      "espnId": "277717",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Álex Sola",
-      "espnId": "286167",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Jon Morcillo",
-      "espnId": "306578",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Almería",
-      "name": "Thalys",
-      "espnId": "361458",
       "status": "inactive",
       "detail": null
     },
@@ -267,20 +134,6 @@
     },
     {
       "teamName": "Granada",
-      "name": "Raúl Lizoain",
-      "espnId": "153481",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Alberto Flores",
-      "espnId": "185100",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
       "name": "Íker García",
       "espnId": "392986",
       "status": "inactive",
@@ -288,64 +141,8 @@
     },
     {
       "teamName": "Granada",
-      "name": "Sergio López",
-      "espnId": "173611",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Benedikt Gimber",
-      "espnId": "220716",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Diego Pampín",
-      "espnId": "264488",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Manu Lama",
-      "espnId": "312144",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Baila Diallo",
-      "espnId": "313347",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
       "name": "Pau Casadesús",
       "espnId": "332011",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Diego Hormigo",
-      "espnId": "356227",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Juanjo",
-      "espnId": "412251",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Bourama Dembelé",
-      "espnId": "423021",
       "status": "inactive",
       "detail": null
     },
@@ -365,71 +162,8 @@
     },
     {
       "teamName": "Granada",
-      "name": "Gerard Gumbau",
-      "espnId": "186181",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Rubén Alcaraz",
-      "espnId": "214317",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Pedro Alemañ",
-      "espnId": "330246",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Mario Jiménez Gambin",
-      "espnId": "409385",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Dylan Rodríguez Vellisca",
-      "espnId": "3094331",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
       "name": "Manuel Maza Barranco",
       "espnId": "3140846",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "José Arnaiz",
-      "espnId": "229522",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Kader Bamba",
-      "espnId": "269263",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Alejandro Marqués",
-      "espnId": "271900",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Jorge Pascual Medina",
-      "espnId": "343634",
       "status": "inactive",
       "detail": null
     },
@@ -441,37 +175,9 @@
       "detail": null
     },
     {
-      "teamName": "Granada",
-      "name": "Owen Emeka",
-      "espnId": "3094492",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Granada",
-      "name": "Chinaza Marvellous Onouha Okonyia",
-      "espnId": "3128637",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Álvaro Aceves",
-      "espnId": "347431",
-      "status": "inactive",
-      "detail": null
-    },
-    {
       "teamName": "Real Valladolid",
       "name": "Lucas Lavagnino",
       "espnId": "361401",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Daniel Martín",
-      "espnId": "388809",
       "status": "inactive",
       "detail": null
     },
@@ -491,57 +197,8 @@
     },
     {
       "teamName": "Real Valladolid",
-      "name": "Carlos Clerc",
-      "espnId": "168363",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Miguel Rubio",
-      "espnId": "273291",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Pablo Tomeo",
-      "espnId": "324949",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Trilli",
-      "espnId": "331988",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Ramón Martínez",
-      "espnId": "332089",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
       "name": "Guillermo Bueno",
       "espnId": "340464",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "David Torres",
-      "espnId": "347433",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Iván Garriel",
-      "espnId": "367677",
       "status": "inactive",
       "detail": null
     },
@@ -554,50 +211,8 @@
     },
     {
       "teamName": "Real Valladolid",
-      "name": "Ryotaro Ito",
-      "espnId": "236070",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Julien Ponceau",
-      "espnId": "276450",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
       "name": "Stanko Juric",
       "espnId": "276578",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Mathis Lachuer",
-      "espnId": "313340",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Thiago Ojeda",
-      "espnId": "318125",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Daniel Pérez",
-      "espnId": "353854",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Víctor Fernández",
-      "espnId": "367679",
       "status": "inactive",
       "detail": null
     },
@@ -619,55 +234,6 @@
       "teamName": "Real Valladolid",
       "name": "Kaj de Rooij",
       "espnId": "271345",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Tai Abed",
-      "espnId": "324954",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Luis Rodriguez",
-      "espnId": "331411",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Juan Latasa",
-      "espnId": "335235",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Yeray Cabanzón",
-      "espnId": "353477",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Victor Barberà",
-      "espnId": "363540",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Robin Van Duiven",
-      "espnId": "364090",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Valladolid",
-      "name": "Adrián Arnun",
-      "espnId": "371617",
       "status": "inactive",
       "detail": null
     },
@@ -1660,13 +1226,6 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Ibai Aguirre",
-      "espnId": "410486",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Oihan Telletxea Sein",
       "espnId": "3127973",
       "status": "inactive",
@@ -1674,22 +1233,8 @@
     },
     {
       "teamName": "Real Sociedad II",
-      "name": "Daniel Díaz",
-      "espnId": "387496",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
       "name": "Ekain Orobengoa",
       "espnId": "396609",
-      "status": "inactive",
-      "detail": null
-    },
-    {
-      "teamName": "Real Sociedad II",
-      "name": "Gorka Carrera",
-      "espnId": "406383",
       "status": "inactive",
       "detail": null
     },
